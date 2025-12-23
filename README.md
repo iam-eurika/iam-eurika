@@ -1,6 +1,6 @@
 # Hey there! 👋 I'm Elikplim a.k.a Eurika.
 
-[![GitHub](https://img.shields.io/badge/GitHub-1mr--newton-181717?style=flat&logo=github)](https://github.com/1mr-newton)
+[![GitHub](https://img.shields.io/badge/GitHub-iam-eurika-181717?style=flat&logo=github)](https://github.com/iam-eurika)
 
 ## About Me
 
