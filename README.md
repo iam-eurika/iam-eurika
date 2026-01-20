@@ -1,7 +1,5 @@
 # Hey there! 👋 I'm Elikplim a.k.a Eurika.
 
-[![GitHub](https://img.shields.io/badge/GitHub-iam-eurika-181717?style=flat&logo=github)](https://github.com/iam-eurika)
-
 ## About Me
 
 I'm a passionate developer who loves building modern web applications. Currently working with cutting-edge technologies to create impactful solutions.
